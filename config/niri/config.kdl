@@ -1,0 +1,11 @@
+// Configuration documentation
+// https://github.com/niri-wm/niri/wiki/Configuration:-Introduction
+
+// https://github.com/niri-wm/niri/wiki/Configuration:-Miscellaneous
+spawn-sh-at-startup "qs"
+spawn-at-startup "awww-daemon"
+
+include "01-input.kdl"
+include "02-monitors.kdl"
+include "03-binds.kdl"
+include "04-misc.kdl"

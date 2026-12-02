@@ -1,0 +1,32 @@
+//https://github.com/niri-wm/niri/wiki/Configuration:-Layout
+layout {
+    gaps 10
+    center-focused-column "never"
+    default-column-width { proportion 0.5; }
+
+    focus-ring {
+        off 
+    }
+
+    border {
+        on
+        width 2
+        active-color "#5e81ac"
+        inactive-color "#3b4252"
+        urgent-color "#9b0000"
+    }
+}
+
+// https://github.com/niri-wm/niri/wiki/Configuration:-Window-Rules
+window-rule {
+    geometry-corner-radius 12
+    clip-to-geometry true
+}
+
+// Example window rule
+// window-rule {
+//     match title="window-name"
+//
+//     open-floating true
+// }
+

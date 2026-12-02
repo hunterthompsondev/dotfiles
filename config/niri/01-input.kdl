@@ -1,0 +1,9 @@
+input {
+    keyboard {
+        xkb {
+            options "caps:escape"	
+        }
+    }
+
+    focus-follows-mouse max-scroll-amount="0%"
+}

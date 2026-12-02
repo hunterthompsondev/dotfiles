@@ -1,0 +1,15 @@
+prefer-no-csd
+// Use "niri msg outputs" to view monitor and output information
+
+// Example monitor congiruation
+// output "eDP-1" {
+//     mode "2880x1800@120.000"
+//     scale 1.75
+//     transform "normal"
+//     position x=0 y=0
+//     backdrop-color "#101010"
+//
+//     hot-corners {
+//         off
+//     }
+// }

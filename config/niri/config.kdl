@@ -4,6 +4,7 @@
 // https://github.com/niri-wm/niri/wiki/Configuration:-Miscellaneous
 spawn-sh-at-startup "qs"
 spawn-at-startup "awww-daemon"
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 
 include "01-input.kdl"
 include "02-monitors.kdl"
